@@ -1,0 +1,11 @@
+brithday_1 = "30/7/2013"
+brithday_2 = "23/4/2013"
+brithday_3 = "22/4/2013"
+brithday_4 = "20/7/2013"
+brithday_5 = "22/1/2013"
+print("My freinds birthdays")
+print("first freind's birthday:-",brithday_1)
+print("second freind's birthday:-",brithday_2)
+print("third freind's birthday:-",brithday_3)
+print("fourth freind's birthday:-",brithday_4)
+print("fifth freind's birthday:-",brithday_5)
